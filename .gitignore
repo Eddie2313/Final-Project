@@ -1,0 +1,19 @@
+# Compiled Java
+*.class
+out/
+bin/
+build/
+target/
+
+# IDE files (except the shared VS Code settings)
+.idea/
+*.iml
+.vscode/*
+!.vscode/settings.json
+.settings/
+.project
+.classpath
+
+# OS junk
+.DS_Store
+Thumbs.db
