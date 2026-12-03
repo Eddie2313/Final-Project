@@ -47,7 +47,7 @@ A Java Swing app where you pick a casino minigame from a lobby and play it. Wins
 |---|---|---|
 | Aldo | Blackjack | `src/games/blackjack/` |
 | Macon | Poker + shared Card/Deck classes | `src/games/poker/`, `src/cards/` |
-| Alex (confirm) | Memory Match | `src/games/memorymatch/` |
+| Alex | Memory Match | `src/games/memorymatch/` |
 | Eduardo | Roulette | `src/games/roulette/` |
 | TBD | Lobby / title screen | `src/lobby/` |
 | TBD | Hi-score tracking | `src/scores/` |
@@ -63,9 +63,26 @@ A Java Swing app where you pick a casino minigame from a lobby and play it. Wins
 
 You need a JDK (Java 17 or newer) and Git. In VS Code, also install the "Extension Pack for Java".
 
+### Installing Git
+
+1. **Install it:**
+   - **Windows:** download from [git-scm.com](https://git-scm.com/download/win) and run the installer (the default options are fine).
+   - **Mac:** open Terminal and run `git --version`. If Git is missing, the Mac offers to install it.
+   - **Linux:** `sudo apt install git` (Ubuntu) or `sudo pacman -S git` (Arch).
+2. **Check it worked:** open a new terminal and run `git --version`.
+3. **Tell Git who you are** (once per computer, using your GitHub email):
+   ```bash
+   git config --global user.name "Your Name"
+   git config --global user.email "you@example.com"
+   ```
+4. **Get access:** make a [GitHub](https://github.com) account, and accept the collaborator invite email.
+5. **Log in:** the first time you push, sign in to GitHub when asked. The easiest way is in VS Code: click the Accounts icon (bottom left) and choose "Sign in with GitHub".
+
+### Getting the code
+
 ```bash
-git clone https://github.com/Eddie2313/Final-Project.git
-cd Final-Project
+git clone https://github.com/Eddie2313/Final-Project-Java-OOP.git
+cd Final-Project-Java-OOP
 ```
 
 Put each class in the folder for its package. For example, `src/games/roulette/RouletteGame.java` starts with `package games.roulette;`.
