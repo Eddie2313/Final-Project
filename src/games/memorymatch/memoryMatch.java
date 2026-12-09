@@ -3,6 +3,7 @@ package games.memorymatch;
 import java.util.Scanner;
 import java.util.Collections;
 import java.util.ArrayList;
+import games.Game
 
 class gridBoard {
     public gridBoard() { }
@@ -127,7 +128,7 @@ class Printer {
     }
 }
 
-public class memoryMatch extends games.Game {
+public class memoryMatch extends Game {
     public memoryMatch() {
         super("Memory Match");
     }
@@ -240,7 +241,7 @@ public class memoryMatch extends games.Game {
                 }
                 attempts++;
             } while (score < numCards / 2);
-            // super.addWin();
+            addWin();
             System.out.println("You win! It took you " + attempts + " attempts to find all matches.");
             if (attempts == numCards / 2) {
             System.out.println("Perfect score!");
