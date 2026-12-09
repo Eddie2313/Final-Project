@@ -2,8 +2,8 @@ package lobby;
 import java.util.Scanner;
 // import games.blackjack.blackJack;
 import games.memorymatch.memoryMatch;
+import games.roulette.Roulette;
 import games.poker.Poker;
-// import games.roulette.Roulette;
 
 public class lobby {
     public static void main(String[] args) {
@@ -34,8 +34,8 @@ public class lobby {
                     pokerGame.play(in);
                     break;
                 case 4:
-                    // Roulette roulette = new Roulette();
-                    // roulette.play(in);
+                    Roulette roulette = new Roulette();
+                    roulette.play(in);
                     break;
                 case 5:
                     System.out.println("Exiting the Game Lobby. Goodbye!");
