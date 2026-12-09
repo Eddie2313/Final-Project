@@ -3,7 +3,7 @@ package games.memorymatch;
 import java.util.Scanner;
 import java.util.Collections;
 import java.util.ArrayList;
-import games.Game
+import games.Game;
 
 class gridBoard {
     public gridBoard() { }
