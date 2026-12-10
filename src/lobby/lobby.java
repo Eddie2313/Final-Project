@@ -1,6 +1,6 @@
 package lobby;
 import java.util.Scanner;
-// import games.blackjack.blackJack;
+import games.blackjack.BlackJack;
 import games.memorymatch.memoryMatch;
 import games.roulette.Roulette;
 import games.poker.Poker;
@@ -11,19 +11,21 @@ public class lobby {
         boolean keepPlaying = true;
         while (keepPlaying) {
             System.out.println("Welcome to the Game Lobby!");
-            System.out.println("Please select a game to play:");
+            System.out.println("\nPlease select a game to play:");
             System.out.println("1. Blackjack");
             System.out.println("2. Memory Match");
             System.out.println("3. Poker");
             System.out.println("4. Roulette");
             System.out.println("5. Exit");
+            System.out.print("\nEnter choice: ");
             int choice = in.nextInt();
             System.out.println();
             System.out.println();
             switch (choice) {
                 case 1:
-                    // blackJack blackJackGame = new blackJack();
-                    // blackJackGame.play(in);
+                    in.nextLine();
+                    BlackJack blackJackGame = new BlackJack();
+                    blackJackGame.play(in);
                     break;
                 case 2:
                     memoryMatch memoryMatchGame = new memoryMatch();
