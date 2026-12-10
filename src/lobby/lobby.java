@@ -1,6 +1,6 @@
 package lobby;
 import java.util.Scanner;
-import games.blackjack.BlackJack;
+import games.blackjack.Blackjack;
 import games.memorymatch.memoryMatch;
 import games.roulette.Roulette;
 import games.poker.Poker;
@@ -24,8 +24,8 @@ public class lobby {
             switch (choice) {
                 case 1:
                     in.nextLine();
-                    BlackJack blackJackGame = new BlackJack();
-                    blackJackGame.play(in);
+                    Blackjack blackjackGame = new Blackjack();
+                    blackjackGame.play(in);
                     break;
                 case 2:
                     memoryMatch memoryMatchGame = new memoryMatch();
